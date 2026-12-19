@@ -1,0 +1,10 @@
+.DS_Store
+.calcom.env
+.stripe.env
+
+# private notes live in MY SHOP/Clients/Dee — never commit
+*.md
+*.txt
+!robots.txt
+_build/
+social/
