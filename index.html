@@ -555,9 +555,10 @@
         <h1>Tell me what's<br>on your mind.<br><span class="amb">I'm listening.</span><span class="h1-what">Life coaching &amp; mentoring · Hot Springs, AR &amp; online</span></h1>
         <p class="lede">Career advice, encouragement, a little direction — or simply someone who'll listen without judgment. No lectures, and never the dreaded <em>"I told you so."</em></p>
         <div class="hcta">
-          <a class="btn lg" href="#talk">Talk to Dee</a>
-          <a class="btn ghost lg" href="#about">About</a>
+          <a class="btn lg" href="https://cal.com/deanna-layne-ci37nm/intro-get-to-know-me">Free 5-minute intro</a>
+          <a class="btn ghost lg" href="#talk">Talk to Dee</a>
         </div>
+        <p class="hnote" style="margin-top:10px">Not sure yet? Meet me first. Five minutes, free, no strings.</p>
         <p class="hnote">Chat, phone or video anywhere · In person too · Completely private</p>
       </div>
 
@@ -757,6 +758,7 @@
     </div>
 
     <h3 style="font-size:clamp(23px,3.2vw,32px);margin:clamp(50px,6vw,76px) 0 0">How long do you need?</h3>
+    <p style="margin:12px 0 0">First time? Start with a <a href="https://cal.com/deanna-layne-ci37nm/intro-get-to-know-me" style="color:inherit;text-decoration:underline;text-underline-offset:3px;font-weight:700">free 5-minute intro</a> so we can meet before you book.</p>
     <div class="plans">
       <div class="plan feat">
         <div class="tag"><span class="dot"></span> Most popular</div>
@@ -950,7 +952,7 @@ try{sessionStorage.lts=sessionStorage.lts||s;s=sessionStorage.lts}catch(e){}
 function hit(e){var u=C+"?e="+e+"&s="+encodeURIComponent(s);navigator.sendBeacon?navigator.sendBeacon(u):fetch(u,{mode:"no-cors",keepalive:true})}
 hit("view");
 document.addEventListener("click",function(ev){var a=ev.target.closest&&ev.target.closest("a");if(!a)return;var h=a.href||"";
-if(h.indexOf("cal.com/letstalk2me/30min")>-1)hit("book30");else if(h.indexOf("cal.com/letstalk2me/talk-now")>-1)hit("book15");
+if(h.indexOf("intro-get-to-know-me")>-1)hit("intro5");else if(h.indexOf("cal.com/letstalk2me/30min")>-1)hit("book30");else if(h.indexOf("cal.com/letstalk2me/talk-now")>-1)hit("book15");
 else if(h.indexOf("buy.stripe.com")>-1)hit("bookmonthly");else if(h.indexOf("mailto:")===0)hit("email")},true);})();
 </script>
 </body>
